@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# venv
+venv/
+semantic_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# large model cache（很重要）
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# huggingface cache（可选）
+~/.cache/
